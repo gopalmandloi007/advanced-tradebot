@@ -1,0 +1,7 @@
+streamlit
+pandas
+plotly
+pandas_ta
+apscheduler
+sqlalchemy
+pyarrow
